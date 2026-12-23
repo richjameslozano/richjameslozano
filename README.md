@@ -33,7 +33,7 @@
 
 ### About
 
-Full Stack Developer and **BSIT Summa Cum Laude** graduate (National University – Mall of Asia) focused on building reliable, cloud-native web platforms, high-throughput event-driven backends, and practical AI workflows. Currently architecting **MailX**, an enterprise omnichannel communication platform at **S.P. Madrid**, and shipping custom web solutions for clients through **Popquery**.
+Full Stack Developer and **BSIT Summa Cum Laude** graduate (National University – Mall of Asia) focused on building reliable, cloud-native web platforms, high-throughput event-driven backends, and practical AI workflows. Currently architecting an enterprise omnichannel communication platform at **S.P. Madrid**, and shipping custom web solutions for clients through **Popquery**.
 
 I pair AI-assisted engineering (Gemini, Kiro, Codex, MCP/SDKs) with strict human code review, automated testing, and CI/CD security gates so what reaches production stays fast, secure, and maintainable.
 
@@ -68,7 +68,7 @@ I pair AI-assisted engineering (Gemini, Kiro, Codex, MCP/SDKs) with strict human
 ### Experience
 
 **Full Stack Developer — S.P. Madrid** *(Jun 2026 – Present · Parañaque City, PH)*
-- Architecting and maintaining **MailX**, an enterprise omnichannel communication platform handling high-volume email, SMS, Viber, and voice blasts with real-time webhook consumers and event-driven pipelines (Python, FastAPI, Celery, Redis, AWS SES/SNS/SQS, PostgreSQL, ClickHouse).
+- Architecting and maintaining an enterprise omnichannel communication platform handling high-volume email, SMS, Viber, and voice blasts with real-time webhook consumers and event-driven pipelines (Python, FastAPI, Celery, Redis, AWS SES/SNS/SQS, PostgreSQL, ClickHouse).
 - Building React (TypeScript/TSX) interfaces with Vite, TanStack Query, and Zustand; enforcing CI/CD quality and security gates via GitHub Actions, Pytest, Vitest, Playwright, SonarQube, AWS Security Agent, and Presidio PII scanning.
 - Integrating generative and analytical AI workflows for client email intent classification and automated HR response feedback, with production monitoring via AWS CloudWatch and Grafana.
 
@@ -180,7 +180,7 @@ I pair AI-assisted engineering (Gemini, Kiro, Codex, MCP/SDKs) with strict human
   </thead>
   <tbody>
     <tr>
-      <td><strong>MailX</strong></td>
+      <td><strong>Omnichannel Project</strong></td>
       <td>Enterprise omnichannel communication platform powering high-volume email, SMS, Viber, and voice blasts with real-time webhooks, AI email classification, and observability.</td>
       <td><code>Python</code> <code>FastAPI</code> <code>React (TSX)</code> <code>AWS</code> <code>Celery</code> <code>Redis</code> <code>PostgreSQL</code> <code>ClickHouse</code></td>
       <td>Private / Enterprise</td>
